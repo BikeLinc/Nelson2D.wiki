@@ -1,5 +1,5 @@
 # Overview
-Nelson is a game engine and editor that is being written in C++ and aims to relatively library and dependency free besides the dependencies listed below. Development is in early progress, larger updates will be posted to this wiki and smaller updates will be facilitated through the issue board.
+Nelson is a game engine and editor that is being written in C++ and aims to be relatively library and dependency free aside from the dependencies listed below. Development is in early progress, larger updates will be posted to this wiki and smaller updates will be facilitated through the issue board.
 
 Project Dependencies:
 - [GLEW](https://github.com/nigels-com/glew)
