@@ -1,7 +1,7 @@
 Nelson is a game engine and editor in development. Large updates will be posted to this site as blog posts while smaller updates will be facilitated through the issue board. The purpose for this project is the creation of a simple and easy-to-extend interface for creating small games.
 
 Features (Planned):
-- ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) 2D Mesh 
+- ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) Mesh 
 - ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Geometry
   - ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Cube
   - ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) Plane
